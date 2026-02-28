@@ -1,4 +1,5 @@
-# ➗ Arithmetic Formatter (Python Mini Project)
+# ➗ Arithmetic Formatter 
+
 ## 📌 Project Overview
 
 The Arithmetic Formatter is a Python function that takes a list of arithmetic problems (addition and subtraction) and formats them vertically and side-by-side, just like students do on paper.
@@ -9,6 +10,7 @@ This project is part of the FreeCodeCamp Scientific Computing with Python curric
 ---
 
 ## Table of Contents
+
 - [Features](features)
 - [Technologies Used](technologies-used)
 - [Function Signature](function-signature)
@@ -88,8 +90,7 @@ More than 4 digits	  `Error: Numbers cannot be more than four digits.`
 
 ## 📂 Project Structure
 
-arithmetic-formatter/
-│
+arithmetic-formatter
 
 ├── arithmetic_formatter_project.py
 
